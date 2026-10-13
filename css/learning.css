@@ -35,7 +35,7 @@
 
 .roadmap__current-marker {
     position: absolute;
-    top: 13px;
+    top: 20px;
     left: -73px;
     font-size: var(--small-font);
     font-weight: var(--thin-font);
